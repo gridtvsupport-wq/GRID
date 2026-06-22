@@ -1,5 +1,5 @@
 # GRID IPTV
-Private IPTV app for Chromecast with Google TV.
+Private IPTV app for Chromecast with Google TV. BETA.
 
 ## Installation
 1. Install Downloader from the Play Store on your Chromecast
